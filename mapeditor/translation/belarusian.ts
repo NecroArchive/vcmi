@@ -6,27 +6,27 @@
     <message>
         <location filename="../inspector/abilitieswidget.ui" line="29"/>
         <source>Abilities</source>
-        <translation type="unfinished">Здольнасці</translation>
+        <translation>Здольнасці</translation>
     </message>
     <message>
         <location filename="../inspector/abilitieswidget.ui" line="52"/>
         <source>Deselect All</source>
-        <translation type="unfinished"></translation>
+        <translation>Зняць усё</translation>
     </message>
     <message>
         <location filename="../inspector/abilitieswidget.ui" line="59"/>
         <source>Select All</source>
-        <translation type="unfinished"></translation>
+        <translation>Выбраць усё</translation>
     </message>
     <message>
         <location filename="../inspector/abilitieswidget.ui" line="66"/>
         <source>Customize</source>
-        <translation type="unfinished"></translation>
+        <translation>Наладзіць</translation>
     </message>
     <message>
         <location filename="../inspector/abilitieswidget.ui" line="97"/>
         <source>&lt;font color=&apos;red&apos;&gt;Displayed skills assume default witch hut implementation. Mods can overwrite it.&lt;/font&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;font color=&apos;red&apos;&gt;Навыкі паказаны для хаткі ведзьмы па змаўчанні. Моды могуць гэта змяніць.&lt;/font&gt;</translation>
     </message>
 </context>
 <context>
@@ -77,146 +77,146 @@
         <location filename="../campaigneditor/campaigneditor.ui" line="14"/>
         <location filename="../campaigneditor/campaigneditor.cpp" line="175"/>
         <source>VCMI Campaign Editor</source>
-        <translation type="unfinished">Рэдактар кампаній VCMI</translation>
+        <translation>Рэдактар кампаній VCMI</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="36"/>
         <source>File</source>
-        <translation type="unfinished">Файл</translation>
+        <translation>Файл</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="48"/>
         <source>Edit</source>
-        <translation type="unfinished">Рэдагаваць</translation>
+        <translation>Рэдагаваць</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="55"/>
         <source>View</source>
-        <translation type="unfinished">Выгляд</translation>
+        <translation>Выгляд</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="67"/>
         <source>Toolbar</source>
-        <translation type="unfinished">Панэль інструментаў</translation>
+        <translation>Панэль інструментаў</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="107"/>
         <source>Open</source>
-        <translation type="unfinished">Адкрыць</translation>
+        <translation>Адкрыць</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="115"/>
         <source>Open Campaignset</source>
-        <translation type="unfinished">Адкрыць набор кампаній</translation>
+        <translation>Адкрыць набор кампаній</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="123"/>
         <source>Save</source>
-        <translation type="unfinished">Захаваць</translation>
+        <translation>Захаваць</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="131"/>
         <source>New</source>
-        <translation type="unfinished">Новы</translation>
+        <translation>Стварыць</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="139"/>
         <source>Save as...</source>
-        <translation type="unfinished">Захаваць як...</translation>
+        <translation>Захаваць як...</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="142"/>
         <source>Ctrl+Shift+S</source>
-        <translation type="unfinished">Ctrl+Shift+S</translation>
+        <translation>Ctrl+Shift+S</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="147"/>
         <location filename="../campaigneditor/campaigneditor.ui" line="150"/>
         <source>Campaign Properties</source>
-        <translation type="unfinished">Уласцівасці кампаніі</translation>
+        <translation>Уласцівасці кампаніі</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="161"/>
         <location filename="../campaigneditor/campaigneditor.ui" line="164"/>
         <source>Scenario Properties</source>
-        <translation type="unfinished">Уласцівасці сцэнара</translation>
+        <translation>Уласцівасці сцэнарыя</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="175"/>
         <location filename="../campaigneditor/campaigneditor.ui" line="178"/>
         <source>Show full background</source>
-        <translation type="unfinished">Паказаць поўнае тло</translation>
+        <translation>Паказаць поўнае тло</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="186"/>
         <source>Exit</source>
-        <translation type="unfinished"></translation>
+        <translation>Выхад</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.ui" line="189"/>
         <source>Ctrl+Q</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Q</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="148"/>
         <source>Scenario editor</source>
-        <translation type="unfinished">Рэдактар сцэнара</translation>
+        <translation>Рэдактар сцэнарыя</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="77"/>
         <location filename="../campaigneditor/campaigneditor.cpp" line="443"/>
         <source>Failed to open campaign</source>
-        <translation type="unfinished"></translation>
+        <translation>Не ўдалося адкрыць кампанію</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="189"/>
         <source>Validation failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Памылка праверкі</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="189"/>
         <source>Campaign has no maps defined.</source>
-        <translation type="unfinished"></translation>
+        <translation>У кампаніі не зададзены карты.</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="267"/>
         <source>Open campaign</source>
-        <translation type="unfinished"></translation>
+        <translation>Адкрыць кампанію</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="269"/>
         <source>All supported campaigns (*.vcmp *.h3c);;VCMI campaigns(*.vcmp);;HoMM3 campaigns(*.h3c)</source>
-        <translation type="unfinished">Усе падтрымліваючыя кампаніі (*.vcmp *.h3c);;Кампаніі VCMI(*.vcmp);;Кампаніі HoMM3(*.h3c)</translation>
+        <translation>Усе сумяшчальныя кампаніі (*.vcmp *.h3c);;Кампаніі VCMI (*.vcmp);;Кампаніі HoMM3 (*.h3c)</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="298"/>
         <source>Open Campaign set</source>
-        <translation type="unfinished">Адкрыць набор кампаній</translation>
+        <translation>Адкрыць набор кампаній</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="298"/>
         <source>Select Campaign set</source>
-        <translation type="unfinished">Выбраць набор кампаній</translation>
+        <translation>Выбраць набор кампаній</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="312"/>
         <source>Open Campaign</source>
-        <translation type="unfinished">Адкрыць кампанію</translation>
+        <translation>Адкрыць кампанію</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="312"/>
         <source>Select Campaign</source>
-        <translation type="unfinished">Выбраць кампанію</translation>
+        <translation>Выбраць кампанію</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="328"/>
         <source>Save campaign</source>
-        <translation type="unfinished">Захаваць кампанію</translation>
+        <translation>Захаваць кампанію</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="330"/>
         <source>VCMI campaigns (*.vcmp)</source>
-        <translation type="unfinished">Кампаніі VCMI (*.vcmp)</translation>
+        <translation>Кампаніі VCMI (*.vcmp)</translation>
     </message>
     <message>
         <location filename="../campaigneditor/campaigneditor.cpp" line="461"/>
